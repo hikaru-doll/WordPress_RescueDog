@@ -18,7 +18,7 @@ defined('ABSPATH') || exit;
     <div class="flex">
       <div class="logo">
         <a href="<?php echo esc_url(home_url()); ?>">
-          <img src="<?php echo esc_url(get_theme_file_uri()); ?>/assets/img/RescueDog.png" alt="レスキュードッグのロゴ" />
+          <img src="<?php echo esc_url(get_theme_file_uri()); ?>/assets/img/RescueDog.png" width="200" height="50" alt="レスキュードッグのロゴ" />
         </a>
       </div>
       <ul class="reception">

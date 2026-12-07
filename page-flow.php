@@ -7,7 +7,7 @@ defined('ABSPATH') || exit;
   <div class="wrapper">
     <h1 class="title"><?php the_title(); ?></h1>
     <div class="image">
-      <img src="<?php echo esc_url(get_theme_file_uri()); ?>//assets/img/adopt-1.webp" alt="飼い主と向かい合う犬">
+      <img src="<?php echo esc_url(get_theme_file_uri()); ?>//assets/img/adopt-1.webp" width="640" height="512" alt="飼い主と向かい合う犬">
     </div>
     <p class="intro">
       私たちの活動にご興味をもっていただき、ありがとうございます。 RescueDogでは、直接の訪問は受け付けていません。 また、こちらの譲渡の条件に合意したうえで「保護犬たちの紹介」ページにて、 "ぜひ里親として迎えたい"と思った犬がみつかれば、 いくつかのステップを踏んだうえで初めてご対面となります。 以下に譲渡の流れを示しました。よくお読みになって、各ステップへ進んでください。

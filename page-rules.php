@@ -7,7 +7,7 @@ defined('ABSPATH') || exit;
   <div class="wrapper">
     <h1 class="title"><?php the_title(); ?></h1>
     <div class="image">
-      <img src="<?php echo esc_url(get_theme_file_uri()); ?>//assets/img/rules.webp" alt="飼い主の隣に座る犬">
+      <img src="<?php echo esc_url(get_theme_file_uri()); ?>//assets/img/rules.webp" width="640" height="427" alt="飼い主の隣に座る犬">
     </div>
     <p class="intro">
       RescueDogでは、保護犬の譲渡に際し、以下の条件をお願いしております。これらの条件は、新しい飼い主が責任を持ち、犬の幸福な生活を保証するために設けられています。ご理解とご協力をお願いいたします。

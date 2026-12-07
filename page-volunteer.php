@@ -7,7 +7,7 @@ defined('ABSPATH') || exit;
   <div class="wrapper">
     <h1 class="title"><?php the_title(); ?></h1>
     <div class="image">
-      <img src="<?php echo esc_url(get_theme_file_uri()); ?>/assets/img/volunteer2.webp" alt="散歩中の保護犬" />
+      <img src="<?php echo esc_url(get_theme_file_uri()); ?>/assets/img/volunteer2.webp" width="640" height="427" alt="散歩中の保護犬" />
     </div>
     <p class="intro">
       私たちの活動にご興味をもっていただき、ありがとうございます。<br>

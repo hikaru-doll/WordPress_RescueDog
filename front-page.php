@@ -10,8 +10,8 @@ defined('ABSPATH') || exit;
       <?php $theme_uri = esc_url(get_theme_file_uri()); ?>
       <source
         media="(min-width: 767px)"
-        srcset="<?php echo $theme_uri; ?>/assets/img/mainvisual-pc.webp" />
-      <img src="<?php echo $theme_uri; ?>/assets/img/mainvisual-sp.webp" alt="犬と人" fetchpriority="high" />
+        srcset="<?php echo $theme_uri; ?>/assets/img/mainvisual-pc.webp" width="1920" height="1280" />
+      <img src="<?php echo $theme_uri; ?>/assets/img/mainvisual-sp.webp" width="500" height="552" alt="犬と人" fetchpriority="high" />
     </picture>
     <div class="catchphrase">
       <h1>Rescue Dog <br>小さな命を、大切な家族へ。</h1>

@@ -18,7 +18,7 @@ defined('ABSPATH') || exit;
         </p>
       </div>
       <div class="image">
-        <img src="<?php echo esc_url(get_theme_file_uri()); ?>/assets/img/protect.webp" alt="保護されている犬たち">
+        <img src="<?php echo esc_url(get_theme_file_uri()); ?>/assets/img/protect.webp" width="640" height="427" alt="保護されている犬たち">
       </div>
     </section>
     <!-- section -->
@@ -33,7 +33,7 @@ defined('ABSPATH') || exit;
         </p>
       </div>
       <div class="image">
-        <img src="<?php echo esc_url(get_theme_file_uri()); ?>/assets/img/medical.jpg" alt="健康診断を受ける保護犬">
+        <img src="<?php echo esc_url(get_theme_file_uri()); ?>/assets/img/medical.jpg" width="640" height="512" alt="健康診断を受ける保護犬">
       </div>
     </section>
     <!-- section -->
@@ -48,7 +48,7 @@ defined('ABSPATH') || exit;
         </p>
       </div>
       <div class="image">
-        <img class="about_image3" src="<?php echo esc_url(get_theme_file_uri()); ?>/assets/img/training.jpg" alt="トレーニング中の保護犬">
+        <img class="about_image3" src="<?php echo esc_url(get_theme_file_uri()); ?>/assets/img/training.jpg" width="640" height="477" alt="トレーニング中の保護犬">
       </div>
     </section>
     <!-- section -->
@@ -61,7 +61,7 @@ defined('ABSPATH') || exit;
         </p>
       </div>
       <div class="image">
-        <img src="<?php echo esc_url(get_theme_file_uri()); ?>/assets/img/adopt-1.webp" alt="里親と向き合う犬">
+        <img src="<?php echo esc_url(get_theme_file_uri()); ?>/assets/img/adopt-1.webp" width="640" height="512" alt="里親と向き合う犬">
       </div>
     </section>
   </div>
