@@ -14,7 +14,7 @@ defined('ABSPATH') || exit;
       <img src="<?php echo $theme_uri; ?>/assets/img/mainvisual-sp.webp" width="500" height="552" alt="犬と人" fetchpriority="high" />
     </picture>
     <div class="catchphrase">
-      <h1>Rescue Dog <br>小さな命を、大切な家族へ。</h1>
+      <h1 class="page-title">Rescue Dog <br>小さな命を、大切な家族へ。</h1>
       <p>
         西宮・宝塚エリアで活動する小さな動物保護施設。<br class="blank" />
         様々な理由で保護した犬を<br />新しい家族へ迎え入れる活動をしています。
