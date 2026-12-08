@@ -114,7 +114,7 @@ PC用
   }
   .nav-menu {
     display: flex;
-    gap: var(--space-s);
+    gap: clamp(1rem, -11rem + 16vw, 3rem);
     padding-right: var(--space-xs);
   }
   .nav-menu li {

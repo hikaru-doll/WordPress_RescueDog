@@ -120,7 +120,7 @@ header.php
 .header.flex {
   padding: var(--space-xxs);
   justify-content: space-between;
-  align-items: left;
+  align-items: center;
 }
 .header > .flex {
   justify-content: left;
