@@ -6,6 +6,7 @@ mainvisual
   position: relative;
   & img {
     width: 100%;
+    object-position: 90% 50%;
   }
 }
 .catchphrase {
@@ -14,10 +15,10 @@ mainvisual
   bottom: 0;
   color: var(--color-white);
   text-align: center;
-  & h2 {
-    font-size: var(--title-h1);
-    margin-bottom: var(--space-xxs);
-  }
+}
+.page-title {
+  font-size: var(--title-h1);
+  margin-bottom: var(--space-xxs);
 }
 /* テキストの読みにくさを軽減 */
 .mainvisual::before {
